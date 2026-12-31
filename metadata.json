@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Virtual Classroom",
+  "description": "A modern virtual classroom website with live seminar stages, collaborative whiteboard, interactive simulations, and cohort scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
